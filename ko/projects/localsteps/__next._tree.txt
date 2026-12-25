@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/0vbv1u_tg_2kx.css","style"]
+:HL["/localsteps-logo.png","image"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"localsteps","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":"projects","h":262240,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"ko","s":["about","privacy","projects"]},"h":393312,"c":"$Q2"}]]
+0:{"b":"hQ03WGMWHwgwWFFZwlmcJ","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
