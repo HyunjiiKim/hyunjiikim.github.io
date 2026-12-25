@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/3ryde0aoz4j7l.css","style"]
+:HL["/_next/static/chunks/2xh-s6444muie.css","style"]
 :HL["/nebneb-ko.jpg","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"nebneb","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"projects","h":262240,"c":"$Q2"}]]
-0:{"b":"8tewE2aOmsRFswSnDNA3B","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"so4H4VG43-bokqIoWwz4Y","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
