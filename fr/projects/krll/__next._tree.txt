@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/2xh-s6444muie.css","style"]
+:HL["/_next/static/chunks/1bier9tfiwkmy.css","style"]
 :HL["/krll-banner.jpg","image"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"krll","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"projects","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"fr","s":["about","privacy","projects"]},"h":393312,"c":"$Q2"}]]
-0:{"b":"6lH02ASVBDooJvV6_9QZx","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"E_m-n8r3l5D0ybrx_Pfvy","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
